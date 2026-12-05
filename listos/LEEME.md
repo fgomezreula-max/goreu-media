@@ -29,3 +29,14 @@ Al publicar:
 | banco-2026-11-18-1 … banco-2026-11-24-3.mp4 (22) | 13–21 s | Banco de videos cortos de noviembre (pantallas del sistema animadas, con voz o música). Revisalos: hablan de peluquerías y de "lanzamos en enero". |
 | frutas-lore-completo.mp4 | 45 s | Lore la frutilla, versión completa (la de 35 s es lore-la-frutilla.mp4) |
 | reel-v2-azul.mp4 | 34 s | Reel versión azul (otra versión de reel-lorena-peinados) |
+
+## Animados con voz (recuperados de lo publicado el 19-20/11)
+| Archivo | Dura | Tema |
+|---|---|---|
+| anim-01-la-pizza.mp4 | 35 s | "Catorce cortes. Cero pizza" |
+| anim-02-turno-madrugada.mp4 | 35 s | "¿Tenés un turnito?" a las 3 AM |
+| anim-03-adelanto.mp4 | 35 s | Tomi y el adelanto |
+| anim-04-cheque.mp4 | 35 s | Doce gustos de empanadas y el cheque |
+| anim-05-shampoo.mp4 | 35 s | La reserva de shampoo |
+| anim-six-sevenaldo-pelicula.mp4 | 2:43 | Six Sevenaldo Da Silva Junior (película) |
+| duelo-1 … duelo-4.mp4 | 28 s aprox. | Duelos de barberías (textos en textos-duelos.json) |
