@@ -22,3 +22,10 @@ Al publicar:
 | duelo-5/6/7.mp4 | 24–30 s | Duelos de barberías (textos en textos-duelos.json) |
 | gastro-v1..v5.mp4 | 20 s | Gastronomía "¿cuál elegís? 1 o 2" |
 | pelu-v1..v5.mp4 | 20 s | Peluquería "¿cuál elegís? 1 o 2" |
+
+## Agregados después (banco de noviembre)
+| Archivo | Dura | Tema |
+|---|---|---|
+| banco-2026-11-18-1 … banco-2026-11-24-3.mp4 (22) | 13–21 s | Banco de videos cortos de noviembre (pantallas del sistema animadas, con voz o música). Revisalos: hablan de peluquerías y de "lanzamos en enero". |
+| frutas-lore-completo.mp4 | 45 s | Lore la frutilla, versión completa (la de 35 s es lore-la-frutilla.mp4) |
+| reel-v2-azul.mp4 | 34 s | Reel versión azul (otra versión de reel-lorena-peinados) |
